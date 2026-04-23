@@ -139,7 +139,7 @@ function Meetings() {
 
   return (
     <>
-      <section className="min-h-[calc(100vh-80px)] bg-[#f5f5f5] px-4 pb-6 pt-7 sm:px-6 lg:px-20">
+      <section className="min-h-[calc(100vh-80px)] bg-[#f5f5f5] px-4 pb-6 pt-0 sm:px-6 lg:px-20">
         <div className="mb-5 flex items-end gap-2 px-1">
           <h1 className="font-serif text-[22px] font-semibold text-[#1d1b18]">
             Scheduled Guru Screenings

@@ -5,13 +5,13 @@ export default function EpisodeControl() {
   const [course, setCourse] = useState("");
 
   return (
-    <section className="min-h-[calc(100vh-80px)] bg-[#f5f5f5] px-4 pb-6 pt-7 sm:px-6 lg:px-20">
+    <section className="min-h-[calc(100vh-80px)] bg-[#f5f5f5] px-4 pb-6 pt-0 sm:px-6 lg:px-20">
       {/* Title */}
       <div className="mb-6">
-        <h1 className="text-xl font-semibold text-[#1f1b16]">
+        <h1 className="text-xl  font-serif font-semibold text-[#1f1b16]">
           Student Episode Control
         </h1>
-        <p className="text-sm text-[#9a8e82] mt-1">
+        <p className="text-sm  text-[#9a8e82] mt-1">
           Enable or disable individual modules/episodes per student
         </p>
       </div>

@@ -74,10 +74,10 @@ export default function MediaLibrary() {
   };
 
   return (
-    <div className="min-h-[calc(100vh-80px)] bg-[#f5f5f5] px-4 pb-6 pt-7 sm:px-6 lg:px-20">
+    <div className="min-h-[calc(100vh-80px)] bg-[#f5f5f5] px-4 pb-6 pt-0 sm:px-6 lg:px-20">
       <div className="flex justify-between items-center mb-4">
         <div>
-          <h1 className="text-xl font-semibold">Media Library</h1>
+          <h1 className="text-xl  font-serif font-semibold">Media Library</h1>
           <p className="text-sm text-gray-400">
             Upload and manage videos, audio files, and PDFs
           </p>

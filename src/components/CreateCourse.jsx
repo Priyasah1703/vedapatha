@@ -47,6 +47,7 @@ const formBorder = "border-gray-300";
 const inputBg = "bg-[rgba(255,255,255,0.92)]";
 const softPanelBg = "bg-[rgba(255,255,255,0.92)]";
 
+
 function StepBadge({ step, currentStep }) {
   if (step.id < currentStep) {
     return (
@@ -130,6 +131,7 @@ function SelectInput({ options, value }) {
 
 function CreateCourse() {
   const [currentStep, setCurrentStep] = useState(1);
+  const [isCaptionEnabled, setIsCaptionEnabled] = useState(false);
 
   const nextStep = () =>
     setCurrentStep((step) => Math.min(step + 1, steps.length));
@@ -185,12 +187,22 @@ function CreateCourse() {
               <FieldLabel>Closed Captions</FieldLabel>
               <div className="flex h-10 items-center gap-3">
                 <button
-                  type="button"
-                  className={`relative h-6 w-10 rounded-full border ${lighterBorder} bg-[#19a130d3]`}
-                >
-                  <span className="absolute left-1 top-1 h-4 w-4 rounded-full bg-white" />
-                </button>
-                <span className="text-sm text-[#8f8378]">Disabled</span>
+  type="button"
+  onClick={() => setIsCaptionEnabled(!isCaptionEnabled)}
+  className={`relative h-6 w-10 rounded-full border ${lighterBorder} transition ${
+    isCaptionEnabled ? "bg-[#19a130d3]" : "bg-[#d9d5d1]"
+  }`}
+>
+  <span
+    className={`absolute top-1 h-4 w-4 rounded-full bg-white transition ${
+      isCaptionEnabled ? "right-1" : "left-1"
+    }`}
+  />
+</button>
+
+<span className="text-sm text-[#8f8378]">
+  {isCaptionEnabled ? "Enabled" : "Disabled"}
+</span>
               </div>
             </div>
           </div>
@@ -446,7 +458,7 @@ function CreateCourse() {
   };
 
   return (
-<section className="min-h-[calc(100vh-80px)] bg-[#f5f5f5] px-4 pb-6 pt-7 sm:px-6 lg:px-20">
+<section className="min-h-[calc(100vh-80px)] bg-[#f5f5f5] px-4 pb-6 pt-0 sm:px-6 lg:px-20">
       <div className="mb-5 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
         <div>
           <h1 className="font-serif text-[22px] font-semibold text-[#1d1b18]">
